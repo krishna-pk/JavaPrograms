@@ -1,0 +1,26 @@
+package Basicprograms;
+import java.util.*;
+
+public class CollectionsDemo {
+	public static void main(String[] args) {
+		try {
+			ArrayList arr =new ArrayList();
+			arr.add(67);
+			arr.add("simbu");
+			arr.add(98);
+			arr.add("pathu thala");
+			System.out.println(arr);
+		}
+		catch(Exception e) {
+			System.err.println("ERROR");
+		}
+		finally {
+		//	scan.close();
+			System.out.println("Always executes");
+			System.out.println(arr.get(5));
+		}
+		
+		    
+	}
+
+}
